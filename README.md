@@ -11,10 +11,10 @@ Mes dépôts publics sont surtout des projets d'école. L'essentiel de mon trava
 
 ## En ligne
 
-- 🛒 **[destokr.com](https://destokr.com)** : marketplace B2B de déstockage entre professionnels
-- 🦷 **[esmiles.ai](https://esmiles.ai)** : aide au diagnostic orthodontique par IA pour les dentistes
-- 📊 **[dataanalyse.fr](https://dataanalyse.fr)** : analyse de données par IA (import, graphiques, rapports, questions en langage naturel)
-- 🎨 **[nsjagency.com](https://nsjagency.com)** : le site de mon studio
+- **[destokr.com](https://destokr.com)** : marketplace B2B de déstockage entre professionnels
+- **[esmiles.ai](https://esmiles.ai)** : aide au diagnostic orthodontique par IA pour les dentistes
+- **[dataanalyse.fr](https://dataanalyse.fr)** : analyse de données par IA (import, graphiques, rapports, questions en langage naturel)
+- **[nsjagency.com](https://nsjagency.com)** : le site de mon studio
 
 ## NSJ Agency
 
