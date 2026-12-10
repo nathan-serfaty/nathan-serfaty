@@ -50,7 +50,7 @@ Mon produit principal, en ligne.
 ## Contributions en équipe
 
 - **[E-Smiles](https://esmiles.ai), orthodontie :** plateforme d'aide au diagnostic par IA pour les dentistes (interface, traduction anglaise, tri automatique des photos)
-- **Fintech, gestion de patrimoine :** agrégation de comptes bancaires, transactions de change, tests Playwright
+- **Fintech, gestion de patrimoine :** agrégation de comptes bancaires, transactions de change
 - **Agent vocal téléphonique pour l'e-commerce :** protection des appels contre la fraude, performances Lighthouse au-dessus de 90
 - **Hackathon Mistral AI :** fine-tuning d'un modèle qui écrit du code de scraping
 
