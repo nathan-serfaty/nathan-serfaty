@@ -2,7 +2,7 @@
 
 Fondateur de **[NSJ Agency](https://nsjagency.com)**, studio tech & design à Paris. Je conçois et je livre des SaaS, des applications web et des systèmes d'IA, de l'idée à la mise en production.
 
-Mes dépôts publics sont surtout des projets d'école. L'essentiel de mon travail est en privé : clés d'API, données clients, code livré sous contrat.
+Mes dépôts publics sont surtout des projets d'école. L'essentiel de mon travail est en privé : données clients, code livré sous contrat.
 
 ## En chiffres
 
