@@ -37,7 +37,7 @@ Commit counts include automated workflow contributions.
 | [**Destokr**](https://destokr.com/) | B2B marketplace for surplus inventory and wholesale clearance |
 | [**NSJ Agency**](https://nsjagency.com/) | Tech & design studio building custom software and digital products |
 | [**DataAnalyse**](https://dataanalyse.fr/) | AI-powered data analysis and business intelligence |
-| [**E-Smiles**](https://esmiles.ai/) | AI-powered orthodontic diagnostic assistance — team contribution |
+| [**E-Smiles**](https://esmiles.ai/) | AI-powered orthodontic diagnostic assistance: team contribution |
 | [**Personal Portfolio**](https://portfolio-nathan-ten.vercel.app/) | An overview of my work and engineering background |
 
 ---
