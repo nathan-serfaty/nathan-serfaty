@@ -21,7 +21,7 @@ Mes dépôts publics sont surtout des projets d'école. L'essentiel de mon trava
 Studio fondé avec Jérémy Manset (direction artistique, branding, UI/UX). Je m'occupe du développement, de l'IA et du produit.
 
 - **Ce qu'on fait :** MVP et sites web, produits SaaS, logiciels sur mesure, branding
-- **Site nsjagency.com** : réservation d'appel, paiement, suivi des conversions
+- **Site nsjagency.com** : réservation d'appel, suivi des conversions
 - **NSJ Growth Engine** : une équipe de 8 agents d'acquisition (SEO, Google Ads, contenu, prospection, closing, développement, analytics), pilotée depuis Telegram, avec budget, garde-fous et validation humaine avant chaque action externe
 
 ## [Destokr](https://destokr.com), marketplace B2B de déstockage (1 200+ commits)
